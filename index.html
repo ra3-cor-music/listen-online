@@ -5,8 +5,75 @@
 <style>
 :root{color-scheme:dark;--bg:#0c1017;--surface:#121923;--surface2:#1c2531;--edge:#2b3543;--fg:#ecf1f6;--m:#98a9bd;--hi:#b5f46a;--cyan:#6bd9e7;--red:#ff9080;--gold:#f7c770;--violet:#b4a1ff;--mono:Consolas,"Courier New",monospace}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif}button,input,select{font:inherit;accent-color:var(--hi)}button,select{cursor:pointer;background:var(--surface2);border:1px solid #334051;border-radius:7px;color:var(--fg);padding:8px 12px;transition:background .14s,border-color .14s}button:hover,select:hover{background:#293648;border-color:#68798f}button:focus-visible,select:focus-visible{outline:2px solid var(--hi);outline-offset:2px}button:disabled{opacity:.48;cursor:default}button.active{background:#263424;border-color:#688a49;color:var(--hi)}button svg{vertical-align:middle}button.bold{font-weight:700;color:#111c0f;background:var(--hi);border-color:transparent}button.bold:hover{background:#ceff96}h1,h2,h3,p{margin:0}h1{font-size:19px;letter-spacing:1px}h2{font-size:16px}small,.dim{font-size:12px;color:var(--m)}.mono,time{font:12px var(--mono);font-variant-numeric:tabular-nums}.lime{color:var(--hi)}.flex,header,nav,.bar,.transport,.between{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.wrap{max-width:1680px;padding:0 28px 24px;margin:auto}header{height:74px;border-bottom:1px solid var(--edge);justify-content:space-between}.logo{width:36px;height:36px}.tag{font:11px var(--mono);letter-spacing:1.4px;color:var(--m)}.dot{width:7px;height:7px;background:currentColor;border-radius:100%;display:inline-block;margin-right:7px}nav{padding:17px 0;flex-wrap:wrap;gap:16px}.tabs,.vars{display:flex;gap:3px;background:#171f2a;padding:4px;border-radius:10px}.tabs button,.vars button{background:transparent;border:0;color:#aab9cc;padding:7px 19px;font-weight:600}.vars button{padding:7px 14px;font-size:13px}.tabs button.active,.vars button.active{background:#303d4b;color:#fff;box-shadow:0 1px 3px #05080c}.tabs button.active{color:#182411;background:var(--hi)}.push{margin-left:auto}.panel{border:1px solid var(--edge);background:var(--surface);border-radius:13px;min-width:0}.padded{padding:18px}.layout{display:grid;grid-template-columns:310px minmax(0,1fr);gap:16px;align-items:start}aside{display:grid;gap:14px;position:sticky;top:12px}.player{overflow:hidden;background:linear-gradient(135deg,#19282a,#131a24 76%)}.status{display:flex;gap:8px;align-items:center;color:var(--hi);font-size:12px}.player h2{font-size:23px;font-weight:650;line-height:1.4;margin:12px 0 2px}.player .dim{min-height:18px}.wavebox{margin:14px 0 5px;position:relative;cursor:pointer;height:58px}.wavebox canvas{height:100%;width:100%}.transport{gap:8px;margin-top:13px}.transport button{padding:5px;background:transparent;border:0;font-size:17px}.transport #play{width:45px;height:45px;padding:0;font-size:17px;line-height:45px;border-radius:50%;background:var(--hi);color:#141b16}.transport select{font-family:var(--mono);padding:6px;font-size:12px}.volume{width:68px}.events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.events button{font-size:13px;padding:9px 3px}.events button[data-act="2"]{color:var(--hi)}.events button[data-act="3"]{color:var(--red)}.events button[data-act="1"]{color:var(--cyan)}.events button[data-act="first"]{grid-column:span 2}.spacer{border-top:1px solid var(--edge);margin:14px 0}.events .wide{grid-column:span 2}select{min-width:0;font-size:13px}#weapon{flex:1}.note{font-size:12px;color:var(--m);line-height:1.75;margin-top:10px}#hint{min-height:41px}.toggle{font-size:12px;color:var(--m);display:flex;align-items:center;gap:4px;cursor:pointer}.toggle input{margin:0}.switches{display:flex;gap:7px;margin:12px 0}.switches button{padding:7px 10px;flex:1}.section{min-width:0;display:grid;gap:14px}.path{padding:16px 18px;min-width:0}.trail{display:flex;align-items:center;gap:8px;overflow:auto;scrollbar-width:thin;padding:12px 0 4px;min-height:50px;white-space:nowrap}.pill{color:var(--m);background:#1c2530;padding:5px 9px;border-radius:6px;font-size:12px;white-space:nowrap;flex-shrink:0}.pill.current{background:#2b3d29;color:var(--hi);outline:1px solid #668744}.pill.future{border:1px dashed #4a6377;color:#bfd1e3;background:none}.path .tag{letter-spacing:0}.arr{color:#64758b}.graph{overflow:hidden}.graphhead{padding:15px 18px;border-bottom:1px solid var(--edge)}.graphhead .between{flex-wrap:wrap}.tiny{padding:5px 9px;font-size:12px}.key{font-size:12px;display:flex;align-items:center;gap:12px;color:var(--m);flex-wrap:wrap}.key i{display:inline-block;height:9px;width:9px;border-radius:2px;margin-right:6px}.maps{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.maps label{color:var(--m);display:flex;align-items:center;gap:8px;font-size:12px}.maps select{font-size:12px;padding:5px 7px;max-width:164px}.board{background:radial-gradient(#3240516b .7px,transparent .8px);background-size:15px 15px}.row{--tint:var(--m);display:grid;grid-template-columns:110px minmax(0,1fr);border-bottom:1px solid #24303e;align-items:stretch}.row:last-child{border:0}.row.live{background:linear-gradient(90deg,color-mix(in srgb,var(--tint) 8%, transparent),transparent)}.axis{padding:13px 12px 13px 17px;border-right:1px solid #283341;display:flex;flex-direction:column;justify-content:center;gap:4px}.axis b{font-weight:600;font-size:13px;color:var(--tint)}.axis small{font:11px var(--mono)}.lane{padding:12px 15px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}.segment{display:flex;flex-wrap:wrap;align-items:center;gap:7px;min-width:0}.node{position:relative;color:color-mix(in srgb,var(--tint) 84%,#fff);border:1px solid color-mix(in srgb,var(--tint) 36%,#142030);background:color-mix(in srgb,var(--tint) 8%,#121b26);padding:0 5px;height:29px;min-width:39px;font:12px var(--mono),"Microsoft YaHei";border-radius:5px;white-space:nowrap}.node:hover{color:white;border-color:var(--tint)}.node.past{border-bottom:3px solid var(--tint)}.node.next{outline:1px dashed var(--hi);outline-offset:2px}.node.now{background:var(--hi);border-color:var(--hi);color:#0b1712;font-weight:800;box-shadow:0 0 15px #b3ff6222}.node+.node:before{content:"";height:1px;width:6px;position:absolute;left:-7px;top:13px;background:color-mix(in srgb,var(--tint) 60%,#142030)}.loop{font-size:11px;color:var(--m);padding:0 4px;white-space:nowrap}.lane .fork{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;padding:4px 9px;border:1px solid #2e3848;border-radius:7px;background:#111923;color:var(--m);font:12px var(--mono),"Microsoft YaHei"}.fork.hot{border-color:var(--hi);color:var(--hi)}.fork .node{font-size:11px;min-width:34px;height:24px}.fork .node+.node:before{top:11px}.group{color:var(--m);font-size:11px;margin-left:5px}.line{display:flex;flex-flow:row wrap;gap:8px;align-items:center}.info{padding:13px 16px;border-top:1px solid var(--edge);font-size:12px;color:var(--m);line-height:1.75}.info strong{color:var(--fg)}#progress{color:var(--hi)}.heading{display:flex;align-items:center;gap:12px}.stat{font:12px var(--mono);color:var(--hi)}.scroll{max-height:260px;overflow:auto}.hist{display:grid;grid-template-columns:60px 130px 1fr 94px;gap:12px;font-size:12px;padding:8px 0;border-bottom:1px solid var(--edge);align-items:center}.hist span:last-child{text-align:right}.hist .mono{color:var(--m)}.hist em{font-style:normal;color:var(--cyan);overflow-wrap:anywhere}details summary{cursor:pointer;color:#d6e1ed;font-weight:600}details p{margin:9px 0;color:var(--m);font-size:13px;line-height:1.8}footer{padding:16px 0;text-align:center;font:11px var(--mono);color:var(--m);letter-spacing:1px}#fault{color:var(--red)}@media(min-width:1500px){.layout{grid-template-columns:340px minmax(0,1fr)}.node{min-width:48px}.axis{padding-left:22px}.row{grid-template-columns:126px minmax(0,1fr)}}@media(max-width:1100px){.wrap{padding:0 14px 16px}.layout{grid-template-columns:276px minmax(0,1fr);gap:12px}.padded{padding:14px}.tabs button{padding:7px 12px}.row{grid-template-columns:90px minmax(0,1fr)}.axis,.lane{padding:11px}.hist{grid-template-columns:50px 90px 1fr 66px}nav{gap:9px}}@media(max-width:830px){.layout{display:block}aside{position:static;grid-template-columns:1fr 1fr;align-items:start;margin-bottom:12px}.tag{letter-spacing:0}.push{margin-left:0}.tabs,.vars{flex:1}.tabs button,.vars button{flex:1;padding:7px;white-space:nowrap}header{height:62px}.transport{justify-content:space-between}.heading{gap:8px}h1{font-size:16px}.brandmeta{display:none}}@media(max-width:630px){.wrap{padding:0 8px}.layout aside{display:grid;grid-template-columns:minmax(0,1fr)}.wavebox{height:38px}.player h2{font-size:19px;margin-top:5px}.panel{border-radius:9px}.graphhead{padding:12px}.row{grid-template-columns:74px minmax(0,1fr)}.axis,.lane{padding:10px 7px}.hist{grid-template-columns:43px 80px 1fr;gap:6px}.hist span:last-child{display:none}.axis b{font-size:12px}.axis small{font-size:10px}.navmeta{display:none}nav{padding:10px 0}.maps{gap:6px}.maps select{max-width:108px}.brandmeta{display:none}.key{gap:7px}.flex{gap:6px}.section{gap:10px}.path{padding:12px}}
+#downloads{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:13px;color:var(--hi);background:#213124;border-color:#48673d}
+#downloads:hover,.pack a:hover{background:#2d432f}
+#install{color:var(--fg);background:var(--surface);width:min(980px,95vw);max-height:92dvh;padding:0;border:1px solid #3b4958;border-radius:16px;box-shadow:0 30px 100px #0009}
+#install::backdrop{background:#05080ed9}
+body:has(#install[open]){overflow:hidden}
+.install-head{position:sticky;top:0;background:var(--surface);padding:16px 24px;border-bottom:1px solid var(--edge);z-index:1}
+.install-head h2{font-size:19px}
+.install-head button{font:24px/1 sans-serif;padding:4px 9px}
+.install-grid{display:grid;grid-template-columns:1.3fr 1fr}
+.install-grid section{min-width:0;padding:22px 24px 25px}
+.install-grid section+section{border-left:1px solid var(--edge);background:#101720}
+.install-grid h3{display:flex;align-items:center;gap:9px;font-size:16px}
+.install-grid h3 span{font:700 13px var(--mono);color:var(--hi)}
+.install-grid p{margin:9px 0 16px;color:#b4c1d0;font-size:13px;line-height:1.8;overflow-wrap:anywhere}
+.install-grid code{color:var(--fg);font:13px/1.65 var(--mono);overflow-wrap:anywhere}
+#packs{display:grid;gap:7px}
+.pack{display:flex;align-items:center;gap:6px;padding:5px 7px 5px 12px;border:1px solid var(--edge);border-radius:9px;background:#161f2a}
+.pack:has(input:checked){background:#1d2c25;border-color:#709451}
+.pack label{display:flex;align-items:center;gap:10px;min-width:0;flex:1;padding:5px 0;cursor:pointer}
+.pack input{margin:0;flex:none;width:15px;height:15px}
+.pack small{display:block;font:11px/1.45 var(--mono);overflow-wrap:anywhere;margin-top:2px}
+.pack a,#skuLink{display:block;text-align:center;text-decoration:none;border-radius:6px;padding:5px 9px;font-size:13px}
+.pack a{flex:none;color:var(--hi);background:#202f2a;min-width:84px}
+.pack a small{color:#c4d5c5}
+.pack a:focus-visible,#skuLink:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+#skuLink{background:var(--hi);color:#182411;padding:11px 8px;font-weight:700;font-size:14px}
+#skuLink:hover{background:#ccff95}
+.config-preview{border:1px solid var(--edge);background:var(--bg);border-radius:8px;padding:14px;margin:16px 0}
+.config-preview strong{display:block;color:var(--hi);font-size:14px;margin:3px 0 10px}
+.config-preview code{display:block;color:#cdd6e1;user-select:all}
+@media(max-width:850px){
+ .install-grid{display:block}
+ .install-grid section+section{border:0;border-top:1px solid var(--edge)}
+ .install-grid section,.install-head{padding:15px}
+ .install-head h2{font-size:17px}
+}
+@media(max-width:630px){
+ #load,.pack label small{display:none}
+ #downloads{padding:7px 9px;gap:4px;font-size:12px;white-space:nowrap}
+ .install-grid p{margin:6px 0 10px}
+ .pack{padding:3px 4px 3px 8px}
+ .pack label{font-size:13px;gap:6px}
+ .pack a{min-width:74px;padding:3px 6px}
+ .config-preview{margin:10px 0;padding:10px}
+}
 </style></head><body><div class="wrap">
-<header><div class="heading"><svg class="logo" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#b5f46a"/><path d="M7 18h3l3-8 4 17 4-21 3 17 2-5h4" stroke="#172317" stroke-linejoin="round" stroke-width="2.4"/></svg><h1>战场配乐 <span style="color:#65768a">/</span> 路径模拟器</h1><span class="tag brandmeta">RA3 1.12　·　CORONA 3.259</span></div><div class="status"><span id="load">正在载入轨道图</span></div></header>
+<header><div class="heading"><svg class="logo" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#b5f46a"/><path d="M7 18h3l3-8 4 17 4-21 3 17 2-5h4" stroke="#172317" stroke-linejoin="round" stroke-width="2.4"/></svg><h1>战场配乐 <span style="color:#65768a">/</span> 路径模拟器</h1><span class="tag brandmeta">RA3 1.12　·　CORONA 3.259</span></div>
+<div class="flex"><span id="load" class="status">正在载入轨道图</span><button id="downloads" aria-haspopup="dialog" aria-controls="install"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>音乐包下载</button></div></header>
+<dialog id="install" aria-labelledby="install-title">
+<form method="dialog" class="between install-head"><h2 id="install-title">音乐包下载与安装</h2><button aria-label="关闭下载窗口">×</button></form>
+<div class="install-grid">
+<section>
+<h3><span>01</span>下载 BIG，五选一</h3>
+<p>将所选的 <code>.big</code> 文件放入《红色警戒 3》游戏目录下的 <code>Data</code> 文件夹。</p>
+<div id="packs" role="radiogroup" aria-label="选择一个音乐包"><div class="pack"><label><input type="radio" name="pack" value="CelestialAndAlliesUprisingAndEmpireUprisingMusic.big" checked><span><strong>神州 + 盟军 + 帝国</strong><small>CelestialAndAlliesUprisingAndEmpireUprisingMusic.big</small></span></label><a href="./CelestialAndAlliesUprisingAndEmpireUprisingMusic.big" download="CelestialAndAlliesUprisingAndEmpireUprisingMusic.big" aria-label="下载神州 + 盟军 + 帝国音乐包"><span>下载</span><small>95.6 MiB</small></a></div>
+<div class="pack"><label><input type="radio" name="pack" value="AlliesUprisingAndEmpireUprisingMusic.big"><span><strong>盟军 + 帝国</strong><small>AlliesUprisingAndEmpireUprisingMusic.big</small></span></label><a href="./AlliesUprisingAndEmpireUprisingMusic.big" download="AlliesUprisingAndEmpireUprisingMusic.big" aria-label="下载盟军 + 帝国音乐包"><span>下载</span><small>30.4 MiB</small></a></div>
+<div class="pack"><label><input type="radio" name="pack" value="CelestialMusic.big"><span><strong>神州</strong><small>CelestialMusic.big</small></span></label><a href="./CelestialMusic.big" download="CelestialMusic.big" aria-label="下载神州音乐包"><span>下载</span><small>66.3 MiB</small></a></div>
+<div class="pack"><label><input type="radio" name="pack" value="AlliesUprisingMusic.big"><span><strong>盟军</strong><small>AlliesUprisingMusic.big</small></span></label><a href="./AlliesUprisingMusic.big" download="AlliesUprisingMusic.big" aria-label="下载盟军音乐包"><span>下载</span><small>20.7 MiB</small></a></div>
+<div class="pack"><label><input type="radio" name="pack" value="EmpireUprisingMusic.big"><span><strong>帝国</strong><small>EmpireUprisingMusic.big</small></span></label><a href="./EmpireUprisingMusic.big" download="EmpireUprisingMusic.big" aria-label="下载帝国音乐包"><span>下载</span><small>22.3 MiB</small></a></div></div>
+</section>
+<section>
+<h3><span>02</span>替换启动配置</h3>
+<p>先备份游戏根目录的 <code>RA3_english_1.12.SkuDef</code>，再用下方下载的同名文件替换它。</p>
+<div class="config-preview" aria-live="polite"><small>当前配置加载</small><strong id="skuTitle"></strong><code id="skuLine"></code></div>
+<a id="skuLink" href="./RA3_english_1.12.SkuDef" download="RA3_english_1.12.SkuDef">下载匹配的 SkuDef</a>
+<p>配置会自动匹配所选音乐包。换包时请一并更新 SkuDef。</p>
+</section>
+</div>
+</dialog>
 <nav><div id="factions" class="tabs"></div><div id="variants" class="vars"></div><span class="dim navmeta" id="source"></span><label class="flex push dim">事件组 <select id="mode"><option value="mp">遭遇战 · S_MP</option><option value="standard">标准 · Standard_Full</option></select></label></nav>
 <div class="layout">
 <aside><section class="panel padded player">
@@ -382,7 +449,27 @@ function send(act){
  }
  go(first(roots[t]),t,reason)
 }
+function bindDownloads(){
+ const dialog=$('install'),template="set-exe Data\\RA3_1.12.game\r\nadd-big Data\\CelestialAndAlliesUprisingAndEmpireUprisingMusic.big\r\nadd-big Data\\Maps12.big\r\nadd-big Data\\Core12.big\r\nadd-config RA3_english_1.11.SkuDef\r\n";
+ const firstPack=$('packs').querySelector('input').value;
+ function select(input){
+  input.checked=true;
+  $('skuTitle').textContent=input.closest('label').querySelector('strong').textContent;
+  $('skuLine').textContent='add-big Data\\'+input.value;
+  const config=template.replace(firstPack,input.value);
+  $('skuLink').href=input.value===firstPack?'./RA3_english_1.12.SkuDef':
+   'data:application/octet-stream;charset=utf-8,'+encodeURIComponent(config)
+ }
+ for(const pack of all('#packs .pack')){
+  const input=pack.querySelector('input');
+  input.onchange=()=>select(input);
+  pack.querySelector('a').onclick=()=>select(input)
+ }
+ select($('packs').querySelector('input:checked'));
+ on('downloads',()=>dialog.showModal());
+}
 function bind(){
+ bindDownloads();
  $('factions').onclick=e=>{if(e.target.dataset.p!=null){p=+e.target.dataset.p;v=0;$('weapon').selectedIndex=[3,1,2,0][p];reset()}};
  $('variants').onclick=e=>{if(e.target.dataset.v!=null){v=+e.target.dataset.v;reset()}};
  $('mode').onchange=reset;
@@ -414,7 +501,7 @@ function bind(){
   let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'}));a.download=F[p]+'-变体'+(v+1)+'-路径.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)
  });
  document.addEventListener('keydown',e=>{
-  if(['INPUT','SELECT'].includes(e.target.tagName))return;
+  if($('install').open||e.target===$('downloads')||['INPUT','SELECT'].includes(e.target.tagName))return;
   if(e.code==='Space'){e.preventDefault();$('play').click()}
   if(e.code==='ArrowRight'){e.preventDefault();skip()}
  })
